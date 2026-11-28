@@ -65,6 +65,15 @@ patch -p1 --fuzz=0 <<'PATCH'
  )
  
  if(WIN32)
+
+--- a/compiler+runtime/src/cpp/jank/aot/processor.cpp
++++ b/compiler+runtime/src/cpp/jank/aot/processor.cpp
+@@ -329,1 +329,1 @@
+-      for(auto const &lib : { "-ljank-static-runtime", "-lm" })
++      for(auto const &lib : { "-ljank-static-runtime", "-lm", "-ldwarf", "-lzstd" })
+@@ -345,1 +345,1 @@
+-      for(auto const &lib : { "-ljank-dynamic-runtime", "-lLLVM", "-lclang-cpp", "-lm", "-lz" })
++      for(auto const &lib : { "-ljank-dynamic-runtime", "-lLLVM", "-lclang-cpp", "-lm", "-lz", "-ldwarf", "-lzstd" })
 PATCH
 
 %define third_party "compiler+runtime/third-party"

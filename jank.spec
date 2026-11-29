@@ -13,7 +13,7 @@
 
 Name:           jank
 Version:        0.1
-Release:        1%{?dist}
+Release:        2%{?dist}
 Summary:        jank is the native Clojure dialect with seamless C++ interop.
 License:        MPL-2.0
 

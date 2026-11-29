@@ -13,7 +13,7 @@
 
 Name:           jank
 Version:        0.1
-Release:        2%{?dist}
+Release:        3%{?dist}
 Summary:        jank is the native Clojure dialect with seamless C++ interop.
 License:        MPL-2.0
 
@@ -34,15 +34,16 @@ BuildRequires:  git
 
 BuildRequires:  boost-devel
 BuildRequires:  clang-devel
+BuildRequires:  libdwarf-devel
 BuildRequires:  libzstd-devel
 BuildRequires:  llvm-devel
 BuildRequires:  zlib-devel
 
-# cpptrace
-BuildRequires:  libdwarf-devel
-
 Requires:       clang
 Requires:       boost-devel
+Requires:       libdwarf-devel
+Requires:       libzstd-devel
+Requires:       redhat-rpm-config
 
 
 %description
